@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Lets the light/dark button control the dark: classes */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Your site colours in light mode */
+@theme {
+  --color-page: #ffffff;
+  --color-card: #f3f4f6;
+  --color-ink: #111827;
+}
+
+/* The same colours in dark mode */
+.dark {
+  --color-page: #09090D;
+  --color-card: #16161c;
+  --color-ink: #ffffff;
+}
+
+body {
+  background-color: var(--color-page);
+  color: var(--color-ink);
+}
