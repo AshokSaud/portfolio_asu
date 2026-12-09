@@ -22,7 +22,7 @@ import { Status } from "../../Global/types/types";
 /* ---------- Settings ---------- */
 
 // same base you use for project images (the server, not the /api path)
-const SERVER_URL = "http://localhost:3000";
+const SERVER_URL = "https://asuportfolio-backend.onrender.com";
 
 // icon name from the database -> lucide component
 // add a new icon here when you use a new name in the admin panel

@@ -41,7 +41,7 @@ function ProjectCard({ project, index }: { project: IProject; index: number }) {
         {/* Project Image */}
         <div className="relative h-52 w-full overflow-hidden">
           <img
-            src={`http://localhost:3000/${project?.imageUrl}`}
+            src={`https://asuportfolio-backend.onrender.com/${project?.imageUrl}`}
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
           />
 
