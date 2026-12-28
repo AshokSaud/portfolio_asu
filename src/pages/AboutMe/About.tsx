@@ -13,13 +13,12 @@ import {
   Wrench,
   type LucideIcon,
 } from "lucide-react";
+
 import Navbar from "../../Global/components/Navbar";
 import { useAppDispatch, useAppSelector } from "../../store/hooks";
 import { getAbout } from "../../store/aboutSlice";
 import type { IService } from "../../store/aboutSlice";
 import { Status } from "../../Global/types/types";
-
-/* ---------- Settings ---------- */
 
 // same base you use for project images (the server, not the /api path)
 const SERVER_URL = "https://asuportfolio-backend.onrender.com";
@@ -28,7 +27,6 @@ const SERVER_URL = "https://asuportfolio-backend.onrender.com";
 // add a new icon here when you use a new name in the admin panel
 const iconMap: Record<string, LucideIcon> = { Code2, Server, Database, Wrench };
 
-// these rarely change, so they stay in the frontend
 const principles = [
   { title: "Keep it simple", color: "#61DAFB", text: "Clear code and clear design are easier to use and easier to maintain." },
   { title: "Keep learning", color: "#22C55E", text: "Every project teaches me something new, and I enjoy that part the most." },
@@ -36,7 +34,6 @@ const principles = [
 ];
 
 /* ---------- Components ---------- */
-
 const ease = [0.22, 1, 0.36, 1] as const;
 
 function Panel({

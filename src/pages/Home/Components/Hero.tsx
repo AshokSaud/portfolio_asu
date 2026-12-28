@@ -2,7 +2,6 @@ import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Banner1 from "../../../assets/Banner1.png";
 import mblbanner from "../../../assets/mblbanner.png"
-// Hanging wooden board picture (must be a transparent PNG). Save it in src/assets with this name.
 import woodboard from "../../../assets/woordboard.png";
 import { useAppDispatch, useAppSelector } from "../../../store/hooks";
 import { getProfile } from "../../../store/heroSlice";
