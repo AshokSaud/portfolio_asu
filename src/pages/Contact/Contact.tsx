@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { Check, Copy, MapPin, Phone, Send } from "lucide-react";
+import { Check, Copy, Send } from "lucide-react";
 import { SiGithub, SiInstagram } from "react-icons/si";
 import Navbar from "../../Global/components/Navbar";
 import { useAppDispatch, useAppSelector } from "../../store/hooks";
@@ -11,6 +11,7 @@ import { Link } from "react-router-dom";
 
 
 const EMAIL = "aaloksaud99@gmail.com";
+
 
 function LinkedinIcon({ size = 18, className = "" }: { size?: number; className?: string }) {
   return (
