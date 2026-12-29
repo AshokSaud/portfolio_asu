@@ -203,7 +203,7 @@ export default function ContactPage() {
             {/* Form */}
             <Panel className="lg:col-span-3 lg:row-span-3" delay={0.2}>
               <h2 className="text-lg font-semibold text-ink sm:text-xl">Send a message</h2>
-              <p className="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
+              <p className="mt-2 text-sm text-neutral-800 dark:text-neutral-300">
                 Drop a message here and it lands straight in my inbox. I usually reply within a day.
               </p>
 
