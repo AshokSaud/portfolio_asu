@@ -209,7 +209,7 @@ export default function AboutPage() {
             className="mb-8 max-w-2xl"
           >
             <h3 className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Who am I?</h3>
-            <p className="mt-3 text-base leading-relaxed text-neutral-700 dark:text-neutral-300">
+            <p className="mt-3 text-base leading-relaxed text-neutral-800 dark:text-neutral-300">
               A little about who I am, what I do and where I'm headed.
             </p>
           </motion.header>
@@ -242,7 +242,7 @@ export default function AboutPage() {
 
                 <div className="mt-8 max-w-2xl space-y-4">
                   {about.intro.map((p, i) => (
-                    <p key={i} className="text-base leading-relaxed text-neutral-700 dark:text-neutral-300">
+                    <p key={i} className="text-base leading-relaxed text-neutral-900 dark:text-neutral-300">
                       {p}
                     </p>
                   ))}
