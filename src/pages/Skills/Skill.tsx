@@ -141,7 +141,7 @@ function SkillPanel({ group, index }: { group: Group; index: number }) {
             <h2 className="text-lg font-semibold text-ink sm:text-xl">{group.title}</h2>
             <span className="text-sm text-neutral-500">{group.skills.length} skills</span>
           </div>
-          <p className="mt-2 max-w-md text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{group.blurb}</p>
+          <p className="mt-2 max-w-md text-sm leading-relaxed text-neutral-900 dark:text-neutral-300">{group.blurb}</p>
 
           {/* Active skill readout */}
           <div className="mt-8 min-h-[64px]" aria-live="polite">
@@ -161,7 +161,7 @@ function SkillPanel({ group, index }: { group: Group; index: number }) {
                 >
                   {current.name}
                 </p>
-                <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{current.note}</p>
+                <p className="mt-1 text-sm text-neutral-900 dark:text-neutral-300">{current.note}</p>
               </motion.div>
             </AnimatePresence>
           </div>
@@ -195,7 +195,7 @@ function SkillPanel({ group, index }: { group: Group; index: number }) {
                     />
                     <span
                       className={`truncate text-sm font-medium transition-colors duration-300 ${
-                        isActive ? "text-ink" : "text-neutral-600 dark:text-neutral-400"
+                        isActive ? "text-ink" : "text-neutral-900 dark:text-neutral-300"
                       }`}
                     >
                       {skill.name}
@@ -246,7 +246,7 @@ export default function SkillsPage() {
             className="mb-10 max-w-2xl"
           >
             <h1 className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Skills</h1>
-            <p className="mt-3 text-base leading-relaxed text-neutral-600 dark:text-neutral-400">
+            <p className="mt-3 text-base leading-relaxed text-neutral-900 dark:text-neutral-300">
               The languages, frameworks and tools I use to build web apps, from the interface to the
               database.
             </p>

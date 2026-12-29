@@ -78,7 +78,7 @@ function ProjectCard({ project, index }: { project: IProject; index: number }) {
             {project.tags.map((tags) => (
               <span
                 key={tags}
-                className="rounded-full border border-ink/10 bg-ink/[0.03] px-3 py-1.5 text-xs text-neutral-600 transition-colors duration-300 group-hover:border-ink/15 group-hover:text-neutral-700 dark:text-neutral-400 dark:group-hover:text-neutral-300"
+                className="rounded-full border border-ink/10 bg-ink/[0.03] px-3 py-1.5 text-xs text-neutral-900 transition-colors duration-300 group-hover:border-ink/15 group-hover:text-neutral-900 dark:text-neutral-300 dark:group-hover:text-neutral-300"
               >
                 {tags}
               </span>
@@ -92,7 +92,7 @@ function ProjectCard({ project, index }: { project: IProject; index: number }) {
             <Link to={project?.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-ink/10 bg-ink/[0.03] px-4 py-3 text-sm font-medium text-neutral-700 transition-all duration-300 hover:border-ink/20 hover:bg-ink/[0.08] hover:text-ink dark:text-neutral-300"
+              className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-ink/10 bg-ink/[0.03] px-4 py-3 text-sm font-medium text-neutral-900 transition-all duration-300 hover:border-ink/20 hover:bg-ink/[0.08] hover:text-ink dark:text-neutral-300"
             >
               <SiGithub size={17} />
               GitHub
@@ -140,7 +140,7 @@ export default function Project() {
           className="mb-12 max-w-2xl"
         >
           <h1 className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Projects</h1>
-          <p className="mt-3 text-base leading-relaxed text-neutral-600 dark:text-neutral-400">
+          <p className="mt-3 text-base leading-relaxed text-neutral-900 dark:text-neutral-300">
             A collection of projects I have built using modern technologies, with clean design and a
             good user experience.
           </p>

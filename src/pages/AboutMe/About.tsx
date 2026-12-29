@@ -132,7 +132,7 @@ function ServiceRow({ service, index }: { service: IService; index: number }) {
         <motion.span
           animate={{ rotate: open ? 45 : 0 }}
           transition={{ duration: reduce ? 0 : 0.3 }}
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-ink/10 text-neutral-600 dark:text-neutral-400 group-hover:text-ink"
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-ink/10 text-neutral-900 dark:text-neutral-300 group-hover:text-ink"
         >
           <Plus size={16} />
         </motion.span>
@@ -149,7 +149,7 @@ function ServiceRow({ service, index }: { service: IService; index: number }) {
             className="overflow-hidden"
           >
             <div className="pb-6 pl-[60px] sm:pl-[68px]">
-              <p className="max-w-xl text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{service.detail}</p>
+              <p className="max-w-xl text-sm leading-relaxed text-neutral-900 dark:text-neutral-300">{service.detail}</p>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {service.tags.map((tag) => (
                   <li
@@ -186,7 +186,7 @@ export default function AboutPage() {
     return (
       <>
         <Navbar />
-        <main className="flex min-h-screen items-center justify-center bg-page text-neutral-600 dark:text-neutral-400">
+        <main className="flex min-h-screen items-center justify-center bg-page text-neutral-900 dark:text-neutral-300">
           {status === Status.ERROR ? "Could not load this page. Please try again later." : "Loading..."}
         </main>
       </>
@@ -229,14 +229,14 @@ export default function AboutPage() {
                         className="h-full w-full object-cover grayscale transition duration-500 group-hover/panel:grayscale-0"
                       />
                     ) : (
-                      <span className="flex h-full w-full items-center justify-center text-2xl font-semibold text-neutral-700 dark:text-neutral-300">
+                      <span className="flex h-full w-full items-center justify-center text-2xl font-semibold text-neutral-900 dark:text-neutral-300">
                         {initials}
                       </span>
                     )}
                   </div>
                   <div>
                     <h2 className="text-xl font-semibold text-ink sm:text-2xl">{about.name}</h2>
-                    <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{about.role}</p>
+                    <p className="mt-1 text-sm text-neutral-900 dark:text-neutral-300">{about.role}</p>
                   </div>
                 </div>
 
@@ -258,7 +258,7 @@ export default function AboutPage() {
                   {about.location}
                 </p>
                 {about.openToWork && (
-                  <span className="flex items-center gap-2 text-sm text-neutral-600 dark:text-neutral-400">
+                  <span className="flex items-center gap-2 text-sm text-neutral-900 dark:text-neutral-300">
                     <span className="relative flex h-2.5 w-2.5">
                       {!reduce && <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-60" />}
                       <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-500" />
@@ -293,7 +293,7 @@ export default function AboutPage() {
             <Reveal className="mt-24 grid grid-cols-1 gap-8 lg:grid-cols-5">
               <div className="lg:col-span-2">
                 <h2 className="text-2xl font-semibold tracking-tight text-ink sm:text-3xl">What I can help with</h2>
-                <p className="mt-3 max-w-sm text-base leading-relaxed text-neutral-600 dark:text-neutral-400">
+                <p className="mt-3 max-w-sm text-base leading-relaxed text-neutral-900 dark:text-neutral-300">
                   From a simple landing page to a full web app with a database.
                 </p>
               </div>
@@ -313,7 +313,7 @@ export default function AboutPage() {
                 <div key={p.title} className="bg-page p-6 transition-colors duration-300 hover:bg-ink/[0.02] sm:p-8">
                   <span className="mb-4 block h-1 w-8 rounded-full" style={{ backgroundColor: p.color }} aria-hidden />
                   <h3 className="text-base font-medium text-ink">{p.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{p.text}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-neutral-900 dark:text-neutral-300">{p.text}</p>
                 </div>
               ))}
             </div>
@@ -327,7 +327,7 @@ export default function AboutPage() {
             >
               <div>
                 <p className="text-xl font-semibold text-ink sm:text-2xl">Have a role or a project in mind?</p>
-                <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">I'd be happy to hear about it.</p>
+                <p className="mt-1 text-sm text-neutral-900 dark:text-neutral-300">I'd be happy to hear about it.</p>
               </div>
               <span className="flex h-12 w-12 shrink-0 items-center justify-center self-start rounded-full bg-ink text-page transition-transform duration-300 group-hover:rotate-45 sm:self-center">
                 <ArrowUpRight size={20} />

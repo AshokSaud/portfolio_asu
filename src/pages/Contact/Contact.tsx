@@ -133,7 +133,7 @@ export default function ContactPage() {
   }
 
   const inputClass =
-    "w-full rounded-2xl border border-ink/[0.08] bg-ink/[0.02] px-4 py-3.5 text-sm text-ink outline-none transition-colors duration-300 placeholder:text-neutral-400 hover:border-ink/15 focus:border-ink/30 focus:bg-ink/[0.04] disabled:opacity-60 dark:placeholder:text-neutral-600";
+    "w-full rounded-2xl border border-ink/[0.08] bg-ink/[0.02] px-4 py-3.5 text-sm text-ink outline-none transition-colors duration-300 placeholder:text-neutral-400 hover:border-ink/15 focus:border-ink/30 focus:bg-ink/[0.04] disabled:opacity-60 dark:placeholder:text-neutral-900";
 
   return (
     <>
@@ -149,7 +149,7 @@ export default function ContactPage() {
             className="mb-8 max-w-2xl"
           >
             <h1 className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Contact</h1>
-            <p className="mt-3 text-base leading-relaxed text-neutral-600 dark:text-neutral-400">
+            <p className="mt-3 text-base leading-relaxed text-neutral-900 dark:text-neutral-300">
               Have a job opening, a project or a question? Send me a message and I will get back to you.
             </p>
           </motion.header>
@@ -171,7 +171,7 @@ export default function ContactPage() {
               </p>
             </div>
 
-            <span className="flex h-10 shrink-0 items-center gap-2 self-start rounded-full border border-ink/10 bg-ink/[0.04] px-5 text-sm font-medium text-neutral-700 transition-colors group-hover:bg-ink group-hover:text-page dark:text-neutral-300 sm:self-center">
+            <span className="flex h-10 shrink-0 items-center gap-2 self-start rounded-full border border-ink/10 bg-ink/[0.04] px-5 text-sm font-medium text-neutral-900 transition-colors group-hover:bg-ink group-hover:text-page dark:text-neutral-300 sm:self-center">
               <AnimatePresence mode="wait" initial={false}>
                 {copied ? (
                   <motion.span
@@ -210,13 +210,13 @@ export default function ContactPage() {
               <form onSubmit={handleSubmit} noValidate className="mt-8 space-y-5">
                 <div className="grid gap-5 sm:grid-cols-2">
                   <div>
-                    <label htmlFor="name" className="mb-2 block text-sm text-neutral-600 dark:text-neutral-400">
+                    <label htmlFor="name" className="mb-2 block text-sm text-neutral-900 dark:text-neutral-300">
                       Name
                     </label>
                     <input id="name" type="text" value={form.name} onChange={update("name")} placeholder="Your name" disabled={isSending} className={inputClass} />
                   </div>
                   <div>
-                    <label htmlFor="email" className="mb-2 block text-sm text-neutral-600 dark:text-neutral-400">
+                    <label htmlFor="email" className="mb-2 block text-sm text-neutral-900 dark:text-neutral-300">
                       Email
                     </label>
                     <input id="email" type="email" value={form.email} onChange={update("email")} placeholder="you@example.com" disabled={isSending} className={inputClass} />
@@ -224,14 +224,14 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <label htmlFor="subject" className="mb-2 block text-sm text-neutral-600 dark:text-neutral-400">
+                  <label htmlFor="subject" className="mb-2 block text-sm text-neutral-900 dark:text-neutral-300">
                     Subject
                   </label>
                   <input id="subject" type="text" value={form.subject} onChange={update("subject")} placeholder="Job offer, project, or just hello" disabled={isSending} className={inputClass} />
                 </div>
 
                 <div>
-                  <label htmlFor="message" className="mb-2 block text-sm text-neutral-600 dark:text-neutral-400">
+                  <label htmlFor="message" className="mb-2 block text-sm text-neutral-900 dark:text-neutral-300">
                     Message
                   </label>
                   <textarea
@@ -290,7 +290,7 @@ export default function ContactPage() {
                           >
                             <Icon size={18} className="text-lg" />
                           </span>
-                          <span className="text-sm font-medium text-neutral-700 group-hover:text-ink dark:text-neutral-300">{social.name}</span>
+                          <span className="text-sm font-medium text-neutral-900 group-hover:text-ink dark:text-neutral-300">{social.name}</span>
                         </span>
                         <span className="text-sm text-neutral-500">{social.handle}</span>
                       </Link>
